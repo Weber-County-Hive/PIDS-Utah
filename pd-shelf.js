@@ -28,6 +28,11 @@ var HBX = {
       "name": "How PIDs Work, in Plain Words"
     },
     {
+      "callNumber": "PD 000.05",
+      "slug": "frozen-tax-base-plain",
+      "name": "When Tax Growth Goes Somewhere Else, in Plain Words"
+    },
+    {
       "callNumber": "PD 100.01",
       "slug": "pid_mechanism_map",
       "name": "Where the Growth Money Goes (PID Mechanism Map)"

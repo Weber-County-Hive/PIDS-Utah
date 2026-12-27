@@ -39,6 +39,16 @@ nav.jump{background:var(--paper);border-bottom:1px solid var(--rule);}
 nav.jump .wrap{padding-block:12px;display:flex;flex-wrap:wrap;gap:8px;}
 nav.jump a{font-family:var(--font-mono);font-size:13px;text-decoration:none;border:1.5px solid var(--rule);border-radius:3px;padding:6px 10px;background:var(--white);color:var(--navy);}
 nav.jump a:hover{border-color:var(--gold);}
+/* fold the section buttons (12/26) */
+details.jumpfold{background:var(--paper);border-bottom:1px solid var(--rule);}
+details.jumpfold>summary{list-style:none;cursor:pointer;}
+details.jumpfold>summary::-webkit-details-marker{display:none;}
+details.jumpfold>summary .wrap{padding-block:12px;}
+details.jumpfold .jump-sum{display:block;font:bold 18px Arial,sans-serif;color:#fff;background:#1b2a4a;padding:12px 16px;border-radius:8px;}
+details.jumpfold[open] .jump-sum{border-radius:8px 8px 0 0;}
+details.jumpfold nav.jump{border-bottom:0;}
+details.jumpfold nav.jump .wrap{padding-top:0;}
+
 main .wrap{padding-block:8px 80px;}
 section.block{margin-top:52px;}
 .eyebrow{font-family:var(--font-mono);color:var(--gold);font-size:13px;letter-spacing:.15em;text-transform:uppercase;margin-bottom:6px;}
@@ -241,6 +251,7 @@ body:has(.topbtn) .hbx-totop{display:none!important}
   </div>
 </header>
 
+<details class="jumpfold"><summary><div class="wrap"><span class="jump-sum">&#9776; Jump to a section (tap to open)</span></div></summary>
 <nav class="jump" aria-label="Jump to section">
   <div class="wrap">
     <a href="#acronyms">Acronyms</a>
@@ -269,6 +280,7 @@ body:has(.topbtn) .hbx-totop{display:none!important}
     <a href="#sources">Sources</a>
   </div>
 </nav>
+</details>
 
 <main>
 <div class="wrap">

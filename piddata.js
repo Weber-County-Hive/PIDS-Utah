@@ -248,6 +248,61 @@ const PID_PAGES = [
     page: "weber-pid-guide.html",
     status: "live",
     pinned: true
+  },
+  {
+    id: "frozen-tax-base-plain",
+    title: "When Tax Growth Goes Somewhere Else, in Plain Words",
+    region: "Start Here",
+    summary: "A plain-language guide to frozen tax bases, redirected tax growth and what these tools mean for residents.",
+    date: "2026-12-26",
+    updated: "2026-12-26",
+    tags: ["start here", "plain words", "tax increment", "schools"],
+    page: "frozen-tax-base-plain.html",
+    status: "live"
+  },
+  {
+    id: "how-pids-work-plain",
+    title: "How PIDs Work, in Plain Words",
+    region: "Start Here",
+    summary: "The plain-words version: what a PID is, who pays, what the SEC and State Auditor said, and a fix already working in Utah.",
+    date: "2026-10-29",
+    updated: "2026-10-29",
+    tags: ["start here", "plain words", "explainer", "bonding", "homebuyers"],
+    page: "how-pids-work-plain.html",
+    status: "live"
+  },
+  {
+    id: "housing-promises-plain",
+    title: "Housing Promises in Plain Words",
+    region: "Statewide",
+    summary: "The Build HUBS Act and Utah's housing record, in plain words.",
+    date: "2026-10-27",
+    updated: "2026-10-27",
+    tags: ["plain words", "housing", "tax increment"],
+    page: "housing-promises-plain.html",
+    status: "live"
+  },
+  {
+    id: "wildcat-square-cra-ogden-plain",
+    title: "Wildcat Square, in Plain Words",
+    region: "Weber County",
+    summary: "A short, plain-language version of the Wildcat Square student housing tax-increment case file.",
+    date: "2026-10-31",
+    updated: "2026-10-31",
+    tags: ["weber county", "plain words", "ogden", "tax increment", "schools", "housing"],
+    page: "wildcat-square-cra-ogden-plain.html",
+    status: "live"
+  },
+  {
+    id: "gibson-ave-lync-crosslink",
+    title: "1781 Gibson Ave. and Lync — Ogden City case file",
+    region: "Weber County",
+    summary: "Cross-reference to the existing Ogden City case file about the RDA land sale, records and questions. Opens the Ogden City version rather than duplicating the story.",
+    date: "2026-11-05",
+    updated: "",
+    tags: ["weber county", "ogden", "case file", "tax increment"],
+    page: "https://weber-county-hive.github.io/Ogden-City/gibson-ave-lync.html",
+    status: "live"
   }
 ];
 

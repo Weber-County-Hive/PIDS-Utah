@@ -136,7 +136,7 @@ body:has(.topbtn) .hbx-totop{display:none!important}
   <div class="eyebrow">BOX ELDER COUNTY — FIELD NOTES</div>
   <h1>Box Elder County Explanation: Stratos, the Ruby Pipeline, and MIDA</h1>
   <p class="sub">How a $100 billion data center got approved with an energy supply that may not actually be there — and how the approval process worked around the local government it sits in.</p>
-  <p class="hbx-dates">Posted Aug. 14, 2026 &middot; Updated Oct. 5, 2026 &middot; Page look updated Nov. 2, 2026</p>
+  <p class="hbx-dates">Posted Aug. 14, 2026 &middot; Updated Dec. 27, 2026 &middot; Page look updated Nov. 2, 2026</p>
 </header>
 
 <main>
@@ -329,7 +329,7 @@ body:has(.topbtn) .hbx-totop{display:none!important}
   <section class="block" id="homeowner">
     <div class="num-eyebrow">04F / WHAT IT DOES TO A LOCAL HOMEOWNER</div>
     <h2 class="block-title">Run the numbers on what's actually being given up</h2>
-    <p class="block-lede">Drag the sliders to see the gap between what standard taxation would generate at any given project valuation, and what's actually been promised to the county.</p>
+    <p class="block-lede">Drag the sliders to see the gap between what standard taxation would generate at any given project valuation, and what's estimated for the county.</p>
 
     <div class="mech-wrap">
       <div class="calc-controls">
@@ -342,17 +342,17 @@ body:has(.topbtn) .hbx-totop{display:none!important}
           <input type="range" id="ruby-rate" min="0.5" max="1.2" step="0.05" value="0.9"/>
         </div>
         <div>
-          <div class="calc-row"><label>What's actually promised to the county per year</label><span id="ruby-promised-out">$108M</span></div>
+          <div class="calc-row"><label>Estimated for the county per year</label><span id="ruby-promised-out">$108M</span></div>
           <input type="range" id="ruby-promised" min="30" max="150" step="1" value="108"/>
         </div>
       </div>
 
       <div style="position:relative;height:260px;margin:24px 0 20px;">
-        <canvas id="rubyGapChart" role="img" aria-label="Bar chart comparing what standard property taxation would generate versus what is actually promised to the county">Comparison chart</canvas>
+        <canvas id="rubyGapChart" role="img" aria-label="Bar chart comparing what standard property taxation would generate versus what is estimated for the county">Comparison chart</canvas>
       </div>
 
       <div class="calc-card" style="display:flex;justify-content:space-between;align-items:baseline;">
-        <span style="font-size:14px;color:var(--ink-soft);">The gap between standard taxation and what's promised</span>
+        <span style="font-size:14px;color:var(--ink-soft);">The gap between standard taxation and what's estimated</span>
         <span style="font-size:20px;font-weight:700;color:var(--flag);" id="ruby-gap-out">$792M/yr</span>
       </div>
     </div>
@@ -616,7 +616,7 @@ body:has(.topbtn) .hbx-totop{display:none!important}
       rubyChart = new Chart(document.getElementById('rubyGapChart'), {
         type: 'bar',
         data: {
-          labels: ['What standard taxation would generate', 'What is actually promised'],
+          labels: [['What standard', 'taxation would', 'generate'], ['What is', 'estimated for', 'the county']],
           datasets: [{
             data: [Math.round(standardM), promisedM],
             backgroundColor: ['#b3261e', '#3f6b4a'],

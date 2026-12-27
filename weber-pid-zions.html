@@ -160,6 +160,29 @@ body:has(.topbtn) .hbx-totop{display:none!important}
 .hbx-shelf details.hbx-list li,.hbx-shelf details.hbx-list p{font-size:16px!important}
 @media(max-width:700px){main table,.wrap table,section table{display:block;overflow-x:auto;max-width:100%}main svg,section svg{max-width:100%;height:auto}}
 </style>
+<style id="hive-jump-related">
+details.jumpfold{background:#FAF6EC;border-bottom:1px solid #e3dccb}
+details.jumpfold>summary{list-style:none;cursor:pointer}
+details.jumpfold>summary::-webkit-details-marker{display:none}
+details.jumpfold>summary .wrap{padding-top:12px;padding-bottom:12px}
+details.jumpfold .jump-sum{display:block;font:bold 18px Arial,sans-serif;color:#fff;background:#1b2a4a;padding:12px 16px;border-radius:8px}
+details.jumpfold[open] .jump-sum{border-radius:8px 8px 0 0}
+details.jumpfold nav.jump{display:block;margin:0;padding:0;border:0;background:transparent;position:static}
+details.jumpfold nav.jump .wrap{display:flex;flex-wrap:wrap;gap:8px;padding-top:0;padding-bottom:16px}
+details.jumpfold nav.jump a{background:#D9B45A!important;border:2px solid #D9B45A!important;color:#14213D!important;font:700 16px Arial,Helvetica,sans-serif!important;padding:10px 16px!important;border-radius:6px!important;text-decoration:none!important}
+details.jumpfold nav.jump a:hover{background:#E8C878!important}
+.hx-conns{margin:16px 0 4px;border-top:1px solid #e3dccb;padding-top:10px}
+.hx-k{font:700 14px Arial,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#7a5f1c;margin-bottom:8px}
+.hx-conn{margin:0 0 12px}
+.hx-go,.hx-words a{display:inline-block;background:#D9B45A;border:2px solid #D9B45A;color:#14213D!important;font:700 16px Arial,Helvetica,sans-serif;padding:10px 14px;border-radius:6px;text-decoration:none!important;line-height:1.3}
+.hx-go:hover,.hx-words a:hover{background:#E8C878}
+p.hx-why{background:#FAF6EC;color:#14213D;border-left:4px solid #D9B45A;padding:10px 12px;margin:6px 0 0;font-size:17px!important;line-height:1.5}
+.hx-words{margin:16px 0 0}
+details.jumpfold>summary>.jw,details.jumpfold nav.jump>.jw{max-width:1040px;margin:0 auto;padding:12px 20px}
+details.jumpfold nav.jump>.jw{display:flex;flex-wrap:wrap;gap:8px;padding-top:0;padding-bottom:16px}
+.hv-update{max-width:1000px;margin:18px auto;padding:18px 22px;background:#fff;border:3px solid #D9B45A;border-radius:10px;color:#14213D;font-size:19px;line-height:1.55}
+.hv-update h2{margin:0 0 8px;font-size:26px;color:#14213D}.hv-update p{margin:0 0 10px}.hv-update li{margin:0 0 8px}
+</style>
 </head>
 <body>
 <div class="hbx-top"><div class="hb-bar"><a href="https://webercountyhive.substack.com/" target="_blank" rel="noopener"><img src="uhp-badge.png" alt="Utah Hive Politics logo"><span><span class="hb-name">Utah Hive Politics</span><span class="hb-sub">from the publisher of The Weber County Hive</span><span class="hb-line-top">The people's publication. We investigate what's best for the public as a whole, not any party or special interest.</span></span></a></div>
@@ -170,23 +193,26 @@ body:has(.topbtn) .hbx-totop{display:none!important}
   <div class="eyebrow"><span class="rule"></span>ACCOUNTABILITY JOURNALISM · STATEWIDE</div>
   <h1>One Firm, Every Hat: Zions' Grip on Utah's <em>PID</em> Market</h1>
   <p class="dek">Zions Bank isn't the biggest underwriter of Utah's Public Infrastructure District bonds — it's something more structural. Across deal after deal, it shows up as the feasibility-study author, the advisor to the government creating the district, and the trustee holding the money afterward. It says so itself, in writing.</p>
-  <p class="hbx-dates">Posted Aug. 30, 2026 &middot; Page look updated Nov. 2, 2026</p>
+  <p class="hbx-dates">Posted Aug. 30, 2026 &middot; Page look updated Dec. 27, 2026</p>
   <div class="pub-mark">
     <img class="circ-bee" src="hive-bee.png" alt="The Hive bee seal">
     <div class="label">The Weber County Hive</div>
   </div>
 </header>
+<details class="jumpfold"><summary><div class="jw"><span class="jump-sum">&#9776; Jump to a section (tap to open)</span></div></summary>
+<nav class="jump" aria-label="Jump to section"><div class="jw">
+<a href="#primer">Start Here</a>
+<a href="#services">Every Role at Once</a>
+<a href="#admission">Zions' Own Words</a>
+<a href="#nordic">Case Study</a>
+<a href="#matrix">The Cross-PID Check</a>
+<a href="#collect">Bills &amp; Foreclosure</a>
+<a href="#fair">Not the Only Player</a>
+<a href="#sources">Sources</a>
+</div></nav>
+</details>
 
-<nav class="jump" aria-label="Section navigation">
-  <button data-scroll-to="primer">Start Here</button>
-  <button data-scroll-to="services">Every Role at Once</button>
-  <button data-scroll-to="admission">Zions' Own Words</button>
-  <button data-scroll-to="nordic">Case Study</button>
-  <button data-scroll-to="matrix">The Cross-PID Check</button>
-  <button data-scroll-to="collect">Bills &amp; Foreclosure</button>
-  <button data-scroll-to="fair">Not the Only Player</button>
-  <button data-scroll-to="sources">Sources</button>
-</nav>
+
 
 <main>
 
@@ -258,6 +284,10 @@ body:has(.topbtn) .hbx-totop{display:none!important}
       </div>
     </div>
     <p>The firm that reviewed the project's feasibility before the district existed became the firm holding its bond money afterward. Nothing here shows a bidding process that considered other firms at either step — which is itself the point: a relationship built early carried forward without needing to compete for the later role.</p>
+<div class="hx-conns"><div class="hx-k">Related story: tap to go straight to the paragraph</div>
+<div class="hx-conn"><a class="hx-go" href="https://weber-county-hive.github.io/followthedeed/weber-hive-nordic-village-froerer.html#:~:text=the%20PAC%20hired%20Zions%20Bank%20for%20%244%2C218.75%20to%20review%20a%20feasibility%20study">The PAC that paid for the Zions review &rarr;</a><p class="hx-why"><b>Why it’s connected:</b> The first step here is a payment from Keep the Valley PAC. That page shows who gave the PAC its money.</p></div>
+</div>
+
 
     <details>
       <summary>It's not just Nordic Village</summary>
@@ -270,7 +300,7 @@ body:has(.topbtn) .hbx-totop{display:none!important}
   <section id="matrix">
     <div class="sec-label">05 — Checking It Against the Record</div>
     <h2>Zions shows up on PID after PID</h2>
-    <p>A check of five recent Utah PID bond indentures and governing documents shows Zions in a formal role on three of them, in different capacities each time:</p>
+    <p>We checked recent Utah PID bond indentures and governing documents. Zions has a formal role in the four listed here: trustee on three, and financial consultant on one.</p>
 
     <div class="matrix-wrap">
       <table class="matrix">
@@ -290,6 +320,10 @@ body:has(.topbtn) .hbx-totop{display:none!important}
     <h2>Bills, payoffs, and foreclosure</h2>
     <p>Every role described so far is about structuring, selling, or holding the debt. One more role, "Special Assessment Administration," is about collecting it — directly from the people living inside the district, for as long as the assessment runs.</p>
     <p>Zions describes the service itself: "assessment allocation, assessment reconciliation and review, billing, payoff calculations, assessment ordinance compliance and amendments, lien releases, foreclosure, and annual reports." This is the function that sends the bill every year, calculates what a homeowner owes if they want to pay off the balance early, and — if payments stop — administers the foreclosure process.</p>
+<div class="hx-conns"><div class="hx-k">Related story: tap to go straight to the paragraph</div>
+<div class="hx-conn"><a class="hx-go" href="https://weber-county-hive.github.io/PIDS-Utah/who-holds-the-risk.html#:~:text=About%20four%20years%20later%2C%20the%20home%20can%20be%20sold">If a homeowner stops paying: the steps in the law &rarr;</a><p class="hx-why"><b>Why it’s connected:</b> This section covers who runs billing and foreclosure. That page shows how an unpaid PID tax can end in a tax sale.</p></div>
+</div>
+
     <p>One example from Zions' own case studies shows how that obligation can outlast the person who originally agreed to it: at the Herriman Towne Center assessment area, a property transfer requires the outstanding assessment be paid in full <strong>unless the new owner consents to a non-judicial foreclosure remedy</strong> — in which case the debt can simply carry forward, owed by whoever owns the property next.</p>
     <p class="cite">These three examples — Red Ledges (Wasatch County), Summit Mountain (Weber County), and Herriman Towne Center — are structured as special assessment areas, a related but not identical financing tool to a Public Infrastructure District. The billing-and-foreclosure administration role itself, however, is the same service line PIDs can also use.</p>
   </section>

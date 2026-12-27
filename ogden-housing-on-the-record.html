@@ -178,6 +178,29 @@ body:has(.topbtn) .hbx-totop{display:none!important}
 @media(max-width:700px){main table,.wrap table,section table{display:block;overflow-x:auto;max-width:100%}main svg,section svg{max-width:100%;height:auto}}
 </style>
 <link rel="stylesheet" href="hive-look.css">
+<style id="hive-jump-related">
+details.jumpfold{background:#FAF6EC;border-bottom:1px solid #e3dccb}
+details.jumpfold>summary{list-style:none;cursor:pointer}
+details.jumpfold>summary::-webkit-details-marker{display:none}
+details.jumpfold>summary .wrap{padding-top:12px;padding-bottom:12px}
+details.jumpfold .jump-sum{display:block;font:bold 18px Arial,sans-serif;color:#fff;background:#1b2a4a;padding:12px 16px;border-radius:8px}
+details.jumpfold[open] .jump-sum{border-radius:8px 8px 0 0}
+details.jumpfold nav.jump{display:block;margin:0;padding:0;border:0;background:transparent;position:static}
+details.jumpfold nav.jump .wrap{display:flex;flex-wrap:wrap;gap:8px;padding-top:0;padding-bottom:16px}
+details.jumpfold nav.jump a{background:#D9B45A!important;border:2px solid #D9B45A!important;color:#14213D!important;font:700 16px Arial,Helvetica,sans-serif!important;padding:10px 16px!important;border-radius:6px!important;text-decoration:none!important}
+details.jumpfold nav.jump a:hover{background:#E8C878!important}
+.hx-conns{margin:16px 0 4px;border-top:1px solid #e3dccb;padding-top:10px}
+.hx-k{font:700 14px Arial,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#7a5f1c;margin-bottom:8px}
+.hx-conn{margin:0 0 12px}
+.hx-go,.hx-words a{display:inline-block;background:#D9B45A;border:2px solid #D9B45A;color:#14213D!important;font:700 16px Arial,Helvetica,sans-serif;padding:10px 14px;border-radius:6px;text-decoration:none!important;line-height:1.3}
+.hx-go:hover,.hx-words a:hover{background:#E8C878}
+p.hx-why{background:#FAF6EC;color:#14213D;border-left:4px solid #D9B45A;padding:10px 12px;margin:6px 0 0;font-size:17px!important;line-height:1.5}
+.hx-words{margin:16px 0 0}
+details.jumpfold>summary>.jw,details.jumpfold nav.jump>.jw{max-width:1040px;margin:0 auto;padding:12px 20px}
+details.jumpfold nav.jump>.jw{display:flex;flex-wrap:wrap;gap:8px;padding-top:0;padding-bottom:16px}
+.hv-update{max-width:1000px;margin:18px auto;padding:18px 22px;background:#fff;border:3px solid #D9B45A;border-radius:10px;color:#14213D;font-size:19px;line-height:1.55}
+.hv-update h2{margin:0 0 8px;font-size:26px;color:#14213D}.hv-update p{margin:0 0 10px}.hv-update li{margin:0 0 8px}
+</style>
 </head>
 <body>
 <div class="hbx-top"><div class="hb-bar"><a href="https://webercountyhive.substack.com/" target="_blank" rel="noopener"><img src="hive-bee-mark.png" alt="Weber County Hive bee mark"><span><span class="hb-name">Weber County Hive</span><span class="hb-sub">Utah Hive Politics</span></span></a></div>
@@ -188,25 +211,26 @@ body:has(.topbtn) .hbx-totop{display:none!important}
     <div class="brandline">PIDS-Utah</div>
     <h1>Ogden and Weber County: Which Homes Are Short?</h1>
     <p class="sub">Weber County's own housing data, prices against paychecks, what "affordable" means in Ogden's new apartments, and where the area's tax growth goes.</p>
-    <div class="dates">Posted Oct. 27, 2026 · Updated Dec. 22, 2026 · Updated Oct. 31, 2026 · Page look updated Nov. 2, 2026 · Corrected Nov. 11, 2026</div>
+    <div class="dates">Posted Oct. 27, 2026 · Updated Dec. 22, 2026 · Updated Oct. 31, 2026 · Updated Dec. 27, 2026 · Corrected Nov. 11, 2026</div>
   </div>
 </header>
+<details class="jumpfold"><summary><div class="jw"><span class="jump-sum">&#9776; Jump to a section (tap to open)</span></div></summary>
+<nav class="jump" aria-label="Jump to section"><div class="jw">
+<a href="#gap">The unit gap</a>
+<a href="#growth">Who's moving in</a>
+<a href="#prices">Prices vs. paychecks</a>
+<a href="#apartments">"Affordable" apartments</a>
+<a href="#tax">Where tax growth goes</a>
+<a href="#homeowners">What it means for homeowners</a>
+<a href="#map">Map</a>
+<a href="#people">Who's involved</a>
+<a href="#questions">Questions</a>
+<a href="#sources">Sources</a>
+<a href="housing-promises-vs-record.html">Statewide case file</a>
+</div></nav>
+</details>
 
-<nav class="jump" aria-label="Jump to section">
-  <div class="wrap">
-    <a href="#gap">The unit gap</a>
-    <a href="#growth">Who's moving in</a>
-    <a href="#prices">Prices vs. paychecks</a>
-    <a href="#apartments">"Affordable" apartments</a>
-    <a href="#tax">Where tax growth goes</a>
-    <a href="#homeowners">What it means for homeowners</a>
-    <a href="#map">Map</a>
-    <a href="#people">Who's involved</a>
-    <a href="#questions">Questions</a>
-    <a href="#sources">Sources</a>
-    <a href="housing-promises-vs-record.html">Statewide case file</a>
-  </div>
-</nav>
+
 
 <main>
 <div class="wrap">
@@ -332,12 +356,17 @@ flowchart TB
         <tr><td>Airport CRA</td><td>Ogden-Hinckley Airport, 837 acres</td><td>Up to $119.32 million over 25 years</td><td class="src">Ogden RDA records; Standard-Examiner</td></tr>
         <tr><td>Continental CRA (WonderBlock)</td><td>26th St., Grant to Lincoln</td><td>Up to $75 million bond (Nov. 15, 2022)</td><td class="src">Sole private partner J. Fisher Companies; bond pledges tax increment and sales/franchise tax</td></tr>
         <tr><td>Adams CRA</td><td>150 acres, Ogden</td><td>About $124 million planned redevelopment</td><td class="src">Ogden RDA, Jan. 2018</td></tr>
-        <tr><td>Wildcat Square CRA (survey)</td><td>Near Weber State</td><td>Not yet set <i>(update Oct. 31, 2026: draft budget up to $3,330,116 over 15 years; hearing Nov. 17)</i></td><td class="src">513-bed student housing; City Council 4-2, May 2026. <a href="wildcat-square-cra-ogden.html">Case file</a></td></tr>
+        <tr><td>Wildcat Square CRA (survey)</td><td>Near Weber State</td><td>Not yet set <i>(update Oct. 31, 2026: draft budget up to $3,330,116 over 15 years. Update Dec. 27, 2026: approved Nov. 17 at about $2.97 million)</i></td><td class="src">513-bed student housing; City Council 4-2, May 2026. <a href="wildcat-square-cra-ogden.html">Case file</a></td></tr>
         <tr><td>Union Station Neighborhood</td><td>Downtown Ogden</td><td>None disclosed yet</td><td class="src">J. Fisher Companies is one of four team members; still in master planning</td></tr>
         <tr><td>Nordic Village CRA and PIDs</td><td>Ogden Valley</td><td>CRA up to $55 million; about $39.4 million in PID bonds issued</td><td class="src">Approved before Ogden Valley City was seated</td></tr>
         <tr><td>West Weber UIPA project area</td><td>About 9,000 acres, west Weber</td><td>About $343 million projected to UIPA over 25 years</td><td class="src">Plan claims about 14,000 housing units "over the course of development"</td></tr>
       </tbody>
     </table>
+<div class="hx-conns"><div class="hx-k">Related stories: tap to go straight to the paragraph</div>
+<div class="hx-conn"><a class="hx-go" href="https://weber-county-hive.github.io/PIDS-Utah/wildcat-square-cra-ogden.html#:~:text=Ogden%20City%20Council%20and%20the%20RDA%20board%20each%20approved%20it%205%E2%80%930">Wildcat Square: how the November vote went &rarr;</a><p class="hx-why"><b>Why it’s connected:</b> It is on this list. That page now has the vote, the smaller budget and who dropped out.</p></div>
+<div class="hx-conn"><a class="hx-go" href="https://weber-county-hive.github.io/PIDS-Utah/nordic-village-case-file.html#:~:text=The%20debt%20clock%20started%20before%20the%20construction%20clock%20did">Nordic Village: bonds sold, no property tax revenue yet &rarr;</a><p class="hx-why"><b>Why it’s connected:</b> It is on this list too. That page shows the bond interest already being paid, and from what money.</p></div>
+</div>
+
   </div>
   <div class="card" style="margin-top:14px"><div class="k">Other increases on Weber bills since 2023</div><p>Weber School District, Central Weber Sewer and Weber Basin Water have raised rates since 2023. Weber County's own rate held flat in 2025 and 2026.</p></div>
 </section>
@@ -385,7 +414,7 @@ flowchart TB
     <div class="card"><div class="k">Clyde Capital Group</div><p>Holds 45% of Nordic Village Venture LLC, the developer entity behind the Nordic Village CRA and PIDs, according to the <a href="https://emma.msrb.org/P31542312.pdf">May 29, 2025 bond offering</a> (p. 81).</p><p class="role">Hive pages: <a href="nordic-village-case-file.html">Nordic Village case file</a> · <a href="https://weber-county-hive.github.io/-weber-county-hive-ledger/clyde-companies-giving.html">Clyde Companies giving (The Ledger)</a></p></div>
     <div class="card"><div class="k">Utah Inland Port Authority</div><p>Runs the West Weber project area (about 9,000 acres), projected to receive about $343 million over 25 years. Its plan claims about 14,000 housing units.</p><p class="role">Hive pages: <a href="https://weber-county-hive.github.io/Unelected-Power/uipa-hearing-fact-check.html">Inland Port Hearing Check</a> · <a href="https://weber-county-hive.github.io/utah-maps/utah-tax-increment-map.html">Map: Where Utah's Tax Increment Goes</a></p></div>
     <div class="card"><div class="k">Weber School District</div><p>Gives up growth revenue inside project areas, and has raised its rate since 2023.</p><p class="role">Hive pages: <a href="weber-pid-school-funds.html">Where Does Your School-Tax Dollar Go?</a> · <a href="https://weber-county-hive.github.io/Taxation/weber-county-taxes-2026.html">Weber County Taxes in 2026</a></p></div>
-    <div class="card"><div class="k">Ogden City Council</div><p>Approved the Wildcat Square CRA survey 4-2 in May 2026 for 513-bed student housing near Weber State. Its draft plan and budget (up to $3,330,116 over 15 years) go to a public hearing Nov. 17, 2026 (<a href="wildcat-square-cra-ogden.html">case file</a>).</p></div>
+    <div class="card"><div class="k">Ogden City Council</div><p>Approved the Wildcat Square CRA survey 4-2 in May 2026 for 513-bed student housing near Weber State. Its draft plan and budget (up to $3,330,116 over 15 years) went to a public hearing Nov. 17, 2026, and were approved 5–0 at about $2.97 million (<a href="wildcat-square-cra-ogden.html">case file</a>).</p></div>
     <div class="card"><div class="k">Jenny Gnagey, Ph.D.</div><p>Presented Ogden's Sept. 10, 2019 housing presentation to the City Council, the source of the unit-gap numbers on this page.</p></div>
   </div>
   <div class="card" style="margin-top:14px"><div class="k">More Hive work on Weber housing and taxes</div>
@@ -1115,7 +1144,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
   [['Ogden FrontRunner',41.2244,-111.9807],['Roy FrontRunner',41.1887,-112.0394]].forEach(function(s){
     L.circle([s[1],s[2]],{radius:804.67,color:'#10233f',weight:2,fillColor:'#10233f',fillOpacity:0.2}).bindPopup('<b>'+s[0]+'</b><br>half-mile circle').addTo(map); b.push([s[1],s[2]]);
   });
-  [['Airport CRA (up to $119.32M)',41.1960,-112.0120],['WonderBlock / Continental CRA (up to $75M bond)',41.2175,-111.9735],['Union Station Neighborhood (no TIF disclosed yet)',41.2201,-111.9813],['Wildcat Square CRA (513 beds; draft budget up to $3.33M; hearing Nov. 17)',41.1930,-111.9440],['Nordic Village CRA + PIDs',41.3100,-111.8650],['West Weber UIPA project area (~$343M projected)',41.2550,-112.2000]].forEach(function(p){
+  [['Airport CRA (up to $119.32M)',41.1960,-112.0120],['WonderBlock / Continental CRA (up to $75M bond)',41.2175,-111.9735],['Union Station Neighborhood (no TIF disclosed yet)',41.2201,-111.9813],['Wildcat Square CRA (513 beds; approved Nov. 17 at about $2.97M)',41.1930,-111.9440],['Nordic Village CRA + PIDs',41.3100,-111.8650],['West Weber UIPA project area (~$343M projected)',41.2550,-112.2000]].forEach(function(p){
     L.marker([p[1],p[2]]).bindPopup('<b>'+p[0]+'</b>').addTo(map); b.push([p[1],p[2]]);
   });
   map.fitBounds(b,{padding:[30,30]});

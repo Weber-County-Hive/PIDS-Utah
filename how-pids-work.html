@@ -61,7 +61,8 @@ tr:nth-child(even) td{background:#f7f4ec}
 td.yes{color:var(--green);font-weight:700}td.no{color:var(--flag);font-weight:700}
 .note{font-size:19px;color:var(--ink-soft)}
 .flips{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:16px 0}
-.flip{perspective:1000px;height:230px;cursor:pointer;border:none;background:none;padding:0;font:inherit;text-align:left}
+.face.back b{display:inline;font-size:inherit}
+.flip{perspective:1000px;height:275px;cursor:pointer;border:none;background:none;padding:0;font:inherit;text-align:left}
 .flip-in{position:relative;width:100%;height:100%;transition:transform .55s;transform-style:preserve-3d}
 .flip.on .flip-in{transform:rotateY(180deg)}
 .face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:10px;padding:20px;display:flex;flex-direction:column;justify-content:center}
@@ -180,8 +181,8 @@ details.jumpfold nav.jump>.jw{display:flex;flex-wrap:wrap;gap:8px;padding-top:0;
 <header>
   <div class="kicker">Utah Hive Politics · PID Research</div>
   <h1>How PIDs Work: Who Pays, and a Fix Already Working in Utah</h1>
-  <p class="dates">Posted Oct. 29, 2026 · Updated Dec. 23, 2026 · Page look updated Dec. 27, 2026</p>
-  <p class="lede">A Public Infrastructure District, or PID, borrows money to build roads and pipes for a new development, and the people who later own the land pay it back. This page shows how that works in Utah today, who carries the cost, what federal regulators and the State Auditor said at the Capitol on Oct. 19, what the Inland Port and MIDA told lawmakers on Oct. 21, and a rule three Utah districts already use so families don't inherit the bill.</p>
+  <p class="dates">Posted Oct. 29, 2026 · Updated Dec. 27, 2026 · Page look updated Dec. 27, 2026</p>
+  <p class="lede">A Public Infrastructure District, or PID, borrows money to build roads and pipes for a new development, and the people who later own the land pay it back. This page shows how that works in Utah today, who carries the cost, what federal regulators and the State Auditor said at the Capitol on Oct. 19, what the Inland Port and MIDA told lawmakers on Oct. 21, and a rule some Utah districts already use so families don't inherit the bill.</p>
   <a class="plainlink" href="how-pids-work-plain.html">Read the plain-words version →</a>
   <p style="margin-top:14px"><a href="index.html">← All PID research</a></p>
 </header>
@@ -220,7 +221,7 @@ details.jumpfold nav.jump>.jw{display:flex;flex-wrap:wrap;gap:8px;padding-top:0;
 <li><b>The SEC's municipal securities director came to the Capitol on Oct. 19</b> and said PIDs have "real potential to become a problem if not handled correctly." He called it surprising that Utah lets state development authorities collect sales tax to repay bonds.</li>
 <li><b>Nine Weber County taxing bodies' property tax budgets rose 92% from 2018 to 2026</b> (State Tax Commission approved budgets), while about $12 million to $14 million a year in growth went to project areas instead.</li>
 <li><b>The State Auditor counts nearly 250 PIDs and similar districts</b>, $5.3 billion borrowed, and fewer than half meeting state transparency rules.</li>
-<li><b>Three Utah districts already require payoff first:</b> Tech Ridge (St. George), Firefly (Eagle Mountain) and Sawmill (Wasatch County). The reform would make that the rule for new PIDs.</li>
+<li><b>Some Utah homes already have to be paid off first.</b> State law requires it before a home is finished in an infrastructure financing district (IFD), like Sawmill in Wasatch County or Sage Creek in Plain City (<a href="https://le.utah.gov/xcode/Title17D/Chapter5/17D-5-S102.html">Utah Code 17D-5-102(2)(d)</a>). It doesn't for PIDs. Some PIDs require it on their own: Tech Ridge (St. George), Firefly (Eagle Mountain) and Avian Shores (Brigham City). The reform would make that the rule for new PIDs.</li>
 </ul>
 </section>
 
@@ -230,9 +231,9 @@ details.jumpfold nav.jump>.jw{display:flex;flex-wrap:wrap;gap:8px;padding-top:0;
 <p>The debt is repaid by the property, through a yearly bill tied to the land. The board is appointed at first, often people who represent the property owners; seats can later move to elections (17D-4-202).</p>
 <h3>Two kinds of PID bills</h3>
 <div class="flips">
-<button class="flip" type="button"><div class="flip-in"><div class="face front"><b>An assessment</b><span>A set dollar amount on each lot</span><span class="tap">Tap to turn over</span></div><div class="face back">Paid in yearly installments. It <b>can be paid off</b>. Some districts require that; most only allow it. Examples: Tech Ridge, Sage Creek, Avian Shores.</div></div></button>
-<button class="flip" type="button"><div class="flip-in"><div class="face front"><b>A mill levy</b><span>An extra property tax rate</span><span class="tap">Tap to turn over</span></div><div class="face back">Added to the yearly tax bill for as long as the bonds last. There is <b>no balance to pay off</b>, and it rises as the home's value rises. Example: Nordic Village PID No. 1, 5 mills ($5 per $1,000 of taxable value).</div></div></button>
-<button class="flip" type="button"><div class="flip-in"><div class="face front"><b>The limit</b><span>How high can it go?</span><span class="tap">Tap to turn over</span></div><div class="face back">A regular PID: up to $15 per $1,000 of taxable value for everything, including limited-tax bonds; levies for general obligation bonds fall outside that cap (17D-4-303). A PID created by MIDA: up to $15 for operations plus a separate bond levy up to $20 per $1,000 (63H-1-202(10)).</div></div></button>
+<button class="flip" type="button"><div class="flip-in"><div class="face front"><b>An assessment</b><span>A set dollar amount on each lot</span><span class="tap">Tap to turn over</span></div><div class="face back"><div>Paid in yearly installments. It <b>can be paid off</b>. IFDs must have it paid before a home is finished. PIDs set their own rule. The amount is set per lot, so it does not move with the home's value.</div></div></div></button>
+<button class="flip" type="button"><div class="flip-in"><div class="face front"><b>A mill levy</b><span>An extra property tax rate</span><span class="tap">Tap to turn over</span></div><div class="face back"><div>Added to the yearly tax bill for as long as the bonds last. There is <b>no balance to pay off</b>. At the same rate, the bill goes up when the home's taxable value goes up, and down when it goes down. Example: Nordic Village PID No. 1, 5 mills ($5 per $1,000 of taxable value).</div></div></div></button>
+<button class="flip" type="button"><div class="flip-in"><div class="face front"><b>The limit</b><span>How high can it go?</span><span class="tap">Tap to turn over</span></div><div class="face back"><div>A regular PID: up to $15 per $1,000 of taxable value for everything, including limited-tax bonds; levies for general obligation bonds fall outside that cap (17D-4-303). A PID created by MIDA: up to $15 for operations plus a separate bond levy up to $20 per $1,000 (63H-1-202(10)).</div></div></div></button>
 </div>
 <div class="callout"><b>The idea behind the reform, in one line:</b> help the developer up front, clear each lot's share at the first sale, and every home sells on equal footing after that. The cost doesn't disappear. It's paid once, up front, usually inside the home price, instead of year after year.</div>
 </section>
@@ -246,12 +247,24 @@ details.jumpfold nav.jump>.jw{display:flex;flex-wrap:wrap;gap:8px;padding-top:0;
 
 <section id="today">
 <h2>Who carries the cost today</h2>
-<p>The assessment is recorded against the land. When the house sells, the bill goes with it to the next owner, and the next, for decades.</p>
+<p>The assessment is recorded against the land. When the house sells, the bill goes with it to the next owner, and the next, for decades, unless the district's rules or state law make someone pay it off first.</p>
 <ul>
-<li>Of 8 districts we checked, 5 let an owner pay it off early only if they choose to. Utah has many more; we have not checked them all.</li>
+<li><b>Who is "the owner" in these papers?</b> At the start, it is whoever holds the land before any lots are sold. At Sage Creek that was one company, SPB Ventures II LLC, which signed for itself and for everyone who owns the land after it (<a href="https://www.utah.gov/pmn/files/1188083.pdf">consent agreement, Oct. 29, 2024</a>). Pat Burns signed the district's petition for that company (<a href="https://entitiesandboundaries.utah.gov/wp-content/uploads/202826-SAGE-CREEK-INFRASTRUCTURE-FINANCING-DISTRICT.pdf">state filing</a>). He is also one of the district's three trustees (<a href="https://www.utah.gov/pmn/files/1188081.pdf">agenda</a>).</li>
+<li><b>Is paying it off a choice?</b> It depends on which paper you read. Sage Creek's <a href="https://www.utah.gov/pmn/files/1188089.pdf">designation resolution</a> says an owner "may prepay." Its <a href="https://www.utah.gov/pmn/files/1188087.pdf">assessment ordinance</a>, section 7(a), requires payoff by the final inspection of each home. So an owner may pay early, but must pay by then.</li>
+<li><b>What payoff does not clear.</b> Paying off the assessment does not end a PID's yearly property tax, and it does not end a tax increment deal (CRA or TIF) on the same land. Tax increment is not a bill an owner can pay off. It is a share of the property tax that goes to the project for a set number of years.</li>
+<li><b>The yearly PID tax moves with value.</b> It goes by what the home is worth, not its size. When the value goes up or down, so does this bill. The table below shows it by home price. A PID paying limited-tax bonds doesn't have to hold a tax-increase hearing unless its rate goes over its limit (<a href="https://le.utah.gov/xcode/Title17D/Chapter4/17D-4-S301.html">Utah Code 17D-4-301(3)(e)</a>).</li>
 <li>Utah law does not require a seller to clear it. It only requires showing the buyer the yearly cost of the PID's tax rate <b>at or before closing</b> (H.B. 507, 2026; Utah Code 57-1-49). A buyer who learns that late and backs out can lose their earnest money.</li>
 <li>An early version of a 2026 bill (H.B. 422) let a buyer who wasn't told back out and keep their earnest money. That was dropped, and the bill did not pass.</li>
 </ul>
+<h3>What the yearly PID tax costs, by home value</h3>
+<div class="tablewrap"><table>
+<tr><th>Home value</th><th>5 mills, home you live in</th><th>5 mills, second home</th><th>15 mills, home you live in</th><th>15 mills, second home</th></tr>
+<tr><td><b>$400,000</b></td><td>$1,100</td><td>$2,000</td><td>$3,300</td><td>$6,000</td></tr>
+<tr><td><b>$550,000</b></td><td>$1,513</td><td>$2,750</td><td>$4,538</td><td>$8,250</td></tr>
+<tr><td><b>$750,000</b></td><td>$2,063</td><td>$3,750</td><td>$6,188</td><td>$11,250</td></tr>
+<tr><td><b>$1,000,000</b></td><td>$2,750</td><td>$5,000</td><td>$8,250</td><td>$15,000</td></tr>
+</table></div>
+<p class="note">Our math, not real bills. This is on top of the regular property tax. Utah taxes a primary home on 55% of its value and a second home on 100% (<a href="https://le.utah.gov/xcode/Title59/Chapter2/59-2-S103.html">Utah Code 59-2-103</a>). 5 mills is Nordic Village's 2026 rate. 15 mills is the most a regular PID can charge (<a href="https://le.utah.gov/xcode/Title17D/Chapter4/17D-4-S303.html">17D-4-303</a>), not counting general obligation bonds. A lot charge is different: Sage Creek's is $64,212.60 for each home, whatever its size or price.</p>
 <h3>Two homes for sale</h3>
 <div class="tablewrap"><table>
 <tr><th>When it sells</th><th>Home outside a PID</th><th>PID home today</th><th>PID home, with the reform</th></tr>
@@ -460,9 +473,9 @@ None of the increase notices the Hive reviewed names increment sharing as a reas
 
 <h3>The numbers from the Auditor's office</h3>
 <div class="flips">
-<button class="flip" type="button"><div class="flip-in"><div class="face front"><b>Nearly 250</b><span>PIDs and infrastructure financing districts since 2019</span><span class="tap">Tap to turn over</span></div><div class="face back">About 150 of them haven't borrowed yet. In August, the office counted 221 PIDs, 71 with debt. The office projects about 500 more over the next decade.</div></div></button>
-<button class="flip" type="button"><div class="flip-in"><div class="face front"><b>$5.3 billion</b><span>borrowed so far</span><span class="tap">Tap to turn over</span></div><div class="face back">Up from $3.6 billion a year earlier. About $13.8 billion once the unbonded districts borrow, and about $44.9 billion projected over the next decade. Bonds often take 30 to 40 years to repay.</div></div></button>
-<button class="flip" type="button"><div class="flip-in"><div class="face front"><b>Fewer than half</b><span>meet the state's transparency rules</span><span class="tap">Tap to turn over</span></div><div class="face back">Per Auditor Tina Cannon. Coalville and the Auditor's office have disputed whether Wohali's PID finances belong on the city's financial reports.</div></div></button>
+<button class="flip" type="button"><div class="flip-in"><div class="face front"><b>Nearly 250</b><span>PIDs and infrastructure financing districts since 2019</span><span class="tap">Tap to turn over</span></div><div class="face back"><div>About 150 of them haven't borrowed yet. In August, the office counted 221 PIDs, 71 with debt. The office projects about 500 more over the next decade.</div></div></div></button>
+<button class="flip" type="button"><div class="flip-in"><div class="face front"><b>$5.3 billion</b><span>borrowed so far</span><span class="tap">Tap to turn over</span></div><div class="face back"><div>Up from $3.6 billion a year earlier. About $13.8 billion once the unbonded districts borrow, and about $44.9 billion projected over the next decade. Bonds often take 30 to 40 years to repay.</div></div></div></button>
+<button class="flip" type="button"><div class="flip-in"><div class="face front"><b>Fewer than half</b><span>meet the state's transparency rules</span><span class="tap">Tap to turn over</span></div><div class="face back"><div>Per Auditor Tina Cannon. Coalville and the Auditor's office have disputed whether Wohali's PID finances belong on the city's financial reports.</div></div></div></button>
 </div>
 <p class="note"><b>A correction to the news coverage:</b> the Salt Lake Tribune reported that PIDs may levy $1.50 per $1,000 of value. The law says 0.015 per dollar, which is <b>$15 per $1,000</b> (Utah Code 17D-4-303(1)). This page uses the law's number.</p>
 
@@ -544,7 +557,7 @@ None of the increase notices the Hive reviewed names increment sharing as a reas
 <tr><td><b>Lomond Heights PID</b><br>Harrisville</td><td>Mill levy up to 5 mills, plus planned assessments</td><td>Levy part: no</td><td>Up to $20M levy bonds and up to $20M assessment bonds approved (2026)</td></tr>
 <tr><td><b>Farr West Landing</b><br>Farr West</td><td>Mill levy up to 6 mills, plus city tax increment</td><td>No</td><td>Not found yet</td></tr>
 <tr><td><b>Promontory Commerce Center PID</b><br>West Weber</td><td>Assessment</td><td>Rules not read yet</td><td>Up to $33.42M approved; $0 issued as of March 2026</td></tr>
-<tr><td><b>Sage Creek IFD</b><br>West Weber</td><td>Assessment</td><td>Yes, if the owner chooses</td><td>$8.155M</td></tr>
+<tr><td><b>Sage Creek IFD</b><br>Plain City</td><td>Assessment, $64,212.60 per home</td><td>Yes. It must be paid by the home's final inspection</td><td>$8.155M</td></tr>
 <tr><td><b>Mount Ogden PIDs</b><br>Snowbasin</td><td>Not checked</td><td>—</td><td>Up to $300M authorized; none issued</td></tr>
 </table></div>
 <p class="note">Also: Brook View IFD (assessment; about $59,298 per home in April 2025, $137,816 in Dec. 2025, $93,868 in Jan. 2026; $10.7M bonds issued), Peak View Plaza IFD (not checked), Longhorn IFD (no borrowing found), Eden Crossing (PID option reserved; no district found yet). "Not found" means not in the records reviewed.</p>
@@ -568,18 +581,21 @@ None of the increase notices the Hive reviewed names increment sharing as a reas
 
 <section id="fix">
 <h2>A fix already working in Utah</h2>
-<p>Three districts already require payoff before a family takes the home:</p>
+<p>State law already requires payoff before a home is finished in an IFD. PIDs have no such law, but some require it in their own papers. Here are five districts whose papers we read:</p>
 <div class="tablewrap"><table>
 <tr><th>District</th><th>When it must be paid</th><th>Who pays, per the documents</th></tr>
 <tr><td><b>Tech Ridge</b><br>St. George</td><td>Before the home goes to the person who lives there, owner or renter</td><td>Not stated. The bill must be cleared by closing, so the builder may pay it or build it into the price.</td></tr>
 <tr><td><b>Firefly No. 1</b><br>Eagle Mountain</td><td>At or before the home goes to the person who lives there (2024 change)</td><td>Not stated. Eagle Mountain approved the change 5-0 on June 18, 2024; the district's own vote record is not yet read.</td></tr>
 <tr><td><b>Sawmill</b><br>Wasatch County</td><td>Homes: at final inspection. Apartments: about 1 year after opening, or when sold to an unrelated buyer</td><td>Homes: the builder, before anyone moves in. Apartments: the owner who rents them out.</td></tr>
+<tr><td><b>Sage Creek IFD</b><br>Plain City</td><td>By the home's final inspection (<a href="https://www.utah.gov/pmn/files/1188087.pdf">ordinance, section 7(a)</a>)</td><td>Not stated. The bill stays on the lot, so it falls to whoever owns the lot at that point.</td></tr>
+<tr><td><b>Avian Shores PID</b><br>Brigham City</td><td>At or before the home goes to a homeowner (<a href="https://entitiesandboundaries.utah.gov/wp-content/uploads/203141-CREATION-OF-AVIAN-SHORES-PUBLIC-INFRASTRUCTURE-DISTRICT.pdf">governing document</a>)</td><td>Not stated. The district can still charge a yearly property tax.</td></tr>
 </table></div>
+<p class="note"><b>Corrected Dec. 27, 2026:</b> this page used to say Sage Creek's bill was paid off only "if the owner chooses," and that 5 of 8 districts worked that way. The Sage Creek line came from its first resolution, which says "may prepay." Its assessment ordinance requires payoff, so that line is fixed and the 5-of-8 count is taken down.</p>
 <div class="callout red"><h3 style="margin-top:0">Do the payoff-first districts have more than one tax?</h3>
 <ul>
 <li><b>Firefly: yes.</b> The 2024 amendment that requires assessments to be paid off before a home goes to the person who lives there also sets a <b>Maximum Debt Mill Levy of 3 mills</b> for residential property. Payoff covers the assessment; a debt levy of up to 3 mills can still be on the home's yearly tax bill while the district has debt. On a $750,000 primary home, 3 mills is about <b>$1,238 a year</b> (an example, not a real bill).</li>
 <li><b>Tech Ridge and Sawmill: not yet known.</b> The records we read for them are their assessment ordinances, which cover only assessments. Their governing documents, which would say whether they can also levy a property tax, haven't been read yet.</li>
-<li><b>Whether any of the three also shares tax increment</b> with a CRA or similar project area has not been checked.</li>
+<li><b>Whether any of these also shares tax increment</b> with a CRA or similar project area has not been checked.</li>
 </ul>
 <p class="note">Source: Eagle Mountain City Council packet, June 18, 2024, First Amendment to the Firefly governing document and interlocal agreement, PDF pages 113–115 ("the Maximum Debt Mill Levy shall be three (3) mills"). Read Oct. 29, 2026. This is why reform part 4 covers <b>everything</b> tied to the land, not just the assessment.</p></div>
 <h3>How much do builders save? What the records show, and an estimate</h3>
@@ -767,7 +783,7 @@ None of the increase notices the Hive reviewed names increment sharing as a reas
 <li><a href="https://www.utah.gov/pmn/files/1362329.pdf">Nordic Village PID No. 1, 2026 final budget</a> · <a href="https://www.utah.gov/pmn/files/1299213.pdf">2025 budget</a> · <a href="https://www.webercountyutah.gov/taxnotice/2026/22-023-0173.pdf">2026 tax notice, parcel 22-023-0173</a></li>
 <li><a href="https://www.utah.gov/pmn/files/1447291.pdf">Lomond Heights PID bond notice (June 12, 2026)</a> · <a href="https://www.utah.gov/pmn/files/1412033.pdf">Promontory Commerce Center PID No. 1 bond notice (March 30, 2026)</a> · <a href="https://www.utah.gov/pmn/files/1379313.docx">PCC Resolution 2026-01</a></li>
 <li><a href="https://www.utah.gov/pmn/files/1330619.docx">Pine View PID No. 2 annexation</a> · <a href="https://www.utah.gov/pmn/files/1174301.docx">Three Bridges PID No. 1</a> · <a href="https://www.utah.gov/pmn/files/1373383.docx">BZI Innovation Park PID No. 1</a></li>
-<li><a href="https://www.utah.gov/pmn/files/1188089.pdf">Sage Creek IFD assessment area</a> · <a href="https://www.utah.gov/pmn/files/1139949.docx">Pointe West PID assessment area</a> · <a href="https://www.utah.gov/pmn/files/1273013.pdf">Brook View IFD (April 2025)</a> · <a href="https://www.utah.gov/pmn/files/1370769.pdf">Brook View IFD (Dec. 2025)</a></li>
+<li><a href="https://www.utah.gov/pmn/files/1188089.pdf">Sage Creek IFD assessment area</a> · <a href="https://www.utah.gov/pmn/files/1188087.pdf">Sage Creek assessment ordinance</a> · <a href="https://www.utah.gov/pmn/files/1188083.pdf">Sage Creek owner consent</a> · <a href="https://www.utah.gov/pmn/files/1139949.docx">Pointe West PID assessment area</a> · <a href="https://www.utah.gov/pmn/files/1273013.pdf">Brook View IFD (April 2025)</a> · <a href="https://www.utah.gov/pmn/files/1370769.pdf">Brook View IFD (Dec. 2025)</a></li>
 <li><a href="https://files.tax.utah.gov/propertytax/nomenclature/weber.pdf">Utah State Tax Commission, Weber County taxing entities</a></li>
 </ul>
 <h3>News</h3>
@@ -795,7 +811,9 @@ var pts=[
 [41.316,-111.866,'Nordic Village PID (Eden)','Mill levy, 5 mills. First PID line on a 2026 tax bill: $6,222 on one commercial parcel.'],
 [41.287,-111.988,'Lomond Heights PID (Harrisville)','Up to $20M levy bonds and up to $20M assessment bonds approved (2026).'],
 [41.297,-112.027,'Farr West Landing (Farr West)','Mill levy up to 6 mills, plus city tax increment.'],
-[41.22,-112.10,'Promontory Commerce Center PID and Sage Creek IFD (West Weber)','PCC annexed about 329.5 acres by board resolution on Jan. 20, 2026.'],
+[41.22,-112.10,'Promontory Commerce Center PID (West Weber)','PCC annexed about 329.5 acres by board resolution on Jan. 20, 2026.'],
+[41.298,-112.085,'Sage Creek IFD (Plain City)','Assessment of $64,212.60 per home, paid off by final inspection.'],
+[41.503,-112.030,'Avian Shores PID (Brigham City)','Lot bill paid off at or before the home goes to a homeowner.'],
 [41.216,-111.857,'Mount Ogden PIDs (Snowbasin)','Up to $300M authorized; none issued.'],
 [40.919,-111.399,'Wohali (Coalville)','Developer filed Chapter 11 on Aug. 8, 2025; almost $35M in PID debt.'],
 [40.507,-111.413,'Sawmill IFD (Wasatch County)','Homes paid off at final inspection; apartments about a year after opening.'],
